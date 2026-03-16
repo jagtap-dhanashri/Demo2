@@ -1,0 +1,21 @@
+package com.iispl.utility;
+
+import com.iispl.entity.Account;
+import com.iispl.entity.Customer;
+import com.iispl.entity.SavingAccount;
+
+public class CustomerUtility {
+
+	public static void main(String[] args) {
+		
+		Account account = new SavingAccount("ACC101");
+		
+		Customer customer = new Customer("Dhana", account);
+		
+		account.display();
+		
+		System.out.println(customer.getAccount().getAccountNo()+ " "+customer.getCustomerName());
+
+	}
+
+}

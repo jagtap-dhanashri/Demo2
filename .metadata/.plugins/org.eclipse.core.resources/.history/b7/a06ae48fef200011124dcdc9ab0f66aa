@@ -1,0 +1,9 @@
+package com.iispl.utility;
+
+import com.iispl.entity.Customer;
+
+public class CustomerUtility {
+	
+	Customer customer = new Customer("Dhana", null)
+
+}

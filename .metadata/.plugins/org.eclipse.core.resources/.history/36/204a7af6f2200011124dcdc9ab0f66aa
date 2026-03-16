@@ -1,0 +1,27 @@
+package com.iispl.utility;
+
+import com.iispl.entity.Account;
+import com.iispl.entity.Customer;
+import com.iispl.entity.SavingAccount;
+
+public class CustomerUtility extends SavingAccount{
+
+	public CustomerUtility(String accountNo) {
+		super(accountNo);
+		// TODO Auto-generated constructor stub
+	}
+
+	public static void main(String[] args) {
+		
+		Account account = new SavingAccount("ACC101");
+		account.
+		
+		Customer customer = new Customer("Dhana", account);
+		
+		
+		
+		System.out.println(customer.getAccount().getAccountNo()+ " "+customer.getCustomerName());
+
+	}
+
+}

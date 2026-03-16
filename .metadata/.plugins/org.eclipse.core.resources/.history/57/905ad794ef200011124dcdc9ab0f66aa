@@ -1,0 +1,11 @@
+package com.iispl.utility;
+
+import com.iispl.entity.Account;
+import com.iispl.entity.Customer;
+
+public class CustomerUtility {
+	Account account = new Account("ACC101");
+	
+	Customer customer = new Customer("Dhana", )
+
+}
